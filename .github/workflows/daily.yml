@@ -29,7 +29,7 @@ jobs:
       - name: 글 수집
         run: python src/collect.py --bodies "$RUNNER_TEMP/bodies.json"
       - name: 요약 도구 설치
-        run: pip install --quiet --require-hashes --only-binary :all: -r requirements.txt
+        run: "pip install --quiet --require-hashes --only-binary=:all: -r requirements.txt"
       - name: AI 요약
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
