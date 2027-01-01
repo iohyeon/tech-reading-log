@@ -1,5 +1,6 @@
 import json
 import sys
+import time
 import unittest
 from datetime import datetime, timedelta
 from pathlib import Path
@@ -26,13 +27,23 @@ class Safety(unittest.TestCase):
         # 검사기가 이 파일을 잡지 않도록 값을 나눠 적는다
         for s in ("sk-" + "ant-api03-abcdefghijk", "gh" + "p_" + "a" * 36, "AKIA" + "ABCDEFGHIJKLMNOP",
                   "010-" + "1234-5678", "900101-" + "1234567", "someone@" + "gmail.com",
-                  "api_key" + " = 'abcdefghijklmnop1234'"):
+                  "api_key" + " = 'abcdefghijklmnop1234'", "sk_" + "live_" + "a1" * 10, "glpat" + "-" + "a1" * 10,
+                  "Bearer " + "a1" * 12, "비밀번호" + ": Hunter2!pw", "+82 10-" + "1234-5678", "０１０-" + "１２３４-５６７８",
+                  "4111-1111-" + "1111-1111", "some\u200bone@" + "naver.com", "postgres://u" + ":pw@db/x"):
             self.assertTrue(safety.find_sensitive(s), s[:6])
             self.assertFalse(safety.find_sensitive(safety.clean_text(s)))
 
     def test_allows_normal_text(self):
         for s in ("1+a@users.noreply.github.com", "git@github.com:a/b.git", "2027-01-01 토큰 1,000개", "https://a.com/20270101123456"):
             self.assertEqual(safety.find_sensitive(s), [])
+
+    def test_hostile_input_stays_fast(self):
+        n = 300_000
+        started = time.monotonic()
+        for s in ("a" * n, "a-" * (n // 2), "<script " * (n // 8), "<!--" * (n // 4), "<a " * (n // 3), "a@" + "a." * (n // 2),
+                  "eyJaaaaaaaaaaa-" * (n // 15), "0" * n):
+            safety.clean_text(s)
+        self.assertLess(time.monotonic() - started, 20)
 
     def test_url(self):
         for bad in ("javascript:alert(1)", "file:///etc/passwd", "https://u:p@example.com/", "", None, "https://a b/"):
@@ -49,15 +60,16 @@ class Safety(unittest.TestCase):
 
 class Fetch(unittest.TestCase):
     def test_blocks_internal_addresses(self):
-        for url in ("http://127.0.0.1/", "http://169.254.169.254/latest", "http://10.0.0.1/", "file:///etc/passwd"):
+        for url in ("http://127.0.0.1/", "http://169.254.169.254/latest", "http://10.0.0.1/", "http://168.63.129.16/", "file:///etc/passwd"):
             with self.assertRaises(ValueError):
                 fetch.assert_public(url)
 
 
 class Collect(unittest.TestCase):
     def test_entity_feed_rejected(self):
-        with self.assertRaises(ValueError):
-            collect.parse_feed(b'<!DOCTYPE a [<!ENTITY x "y">]><rss/>', {"name": "a", "topic": "ai"})
+        for raw in (b'<!DOCTYPE a [<!ENTITY x "y">]><rss/>', b'<!DOCTYPE a [<!EN\x00TITY x "y">]><rss/>'):
+            with self.assertRaises(ValueError):
+                collect.parse_feed(raw, {"name": "a", "topic": "ai"})
 
     def test_select(self):
         config = {"topics": [{"id": "ai", "slots": 2, "max_age_days": 3}, {"id": "korea", "slots": 1, "max_age_days": 3}]}

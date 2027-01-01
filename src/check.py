@@ -29,6 +29,8 @@ def main():
             text = (ROOT / name).read_text("utf-8", "replace")
         else:
             continue
+        if "\0" in text:
+            problems.append(f"{name}: 글자가 아닌 파일(사진에는 위치 정보가 남을 수 있음)")
         for kind, pos in find_sensitive(text):
             problems.append(f"{name}:{text.count(chr(10), 0, pos) + 1}: {kind}")
     if staged:
@@ -38,6 +40,11 @@ def main():
         emails = git("log", "--format=%ae%n%ce").decode().split() if has_head else []
     if any(not ALLOWED_EMAIL.search(e) for e in emails):
         problems.append("커밋 작성자: GitHub 비공개용 이메일이 아님")
+    if "--history" in sys.argv:
+        # 올렸다가 지운 값과 커밋 메시지까지 본다
+        for commit in git("rev-list", "--all").decode().split():
+            text = git("show", "--format=%B", "--text", commit).decode("utf-8", "replace")
+            problems += [f"커밋 {commit[:8]}: {kind}" for kind in sorted({k for k, _ in find_sensitive(text)})]
     if problems:
         print("\n".join(problems))
         sys.exit("보안 검사 실패")

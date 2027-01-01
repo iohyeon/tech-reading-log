@@ -40,10 +40,10 @@ def parse_date(value):
 
 
 def parse_feed(raw, source):
-    if b"<!ENTITY" in raw:
-        raise ValueError("엔티티 선언이 있는 피드는 거부")
     # 일부 피드에 섞인, XML이 허용하지 않는 제어 문자를 없앤다
     raw = re.sub(rb"[\x00-\x08\x0b\x0c\x0e-\x1f]", b"", raw)
+    if b"<!ENTITY" in raw:
+        raise ValueError("엔티티 선언이 있는 피드는 거부")
     root = ET.fromstring(raw.lstrip())
     entries = [e for e in root.iter() if local(e.tag) in ("item", "entry")]
     channel_date = next((parse_date(e.text) for e in root.iter() if local(e.tag) == "lastBuildDate"), None)
@@ -142,6 +142,18 @@ def select(items, config, history, now):
     return picks, more
 
 
+def read_body(pick):
+    try:
+        return clean_text(article_text(pick["url"]))
+    except Exception as e:
+        print(f"본문 읽기 실패: {pick['source']} ({type(e).__name__})")
+        return ""
+
+
+def save_bodies(path, bodies):
+    Path(path).write_text(json.dumps({k: v[:BODY_LIMIT] for k, v in bodies.items()}, ensure_ascii=False), "utf-8")
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--bodies", required=True, help="요약에 쓸 본문을 둘 임시 파일(저장소 밖)")
@@ -149,7 +161,10 @@ def main():
     now = datetime.now(KST)
     out = ROOT / "data" / f"{now:%Y-%m-%d}.json"
     if out.exists():
-        print("오늘 글이 이미 있어 건너뜀")
+        # 요약이 빠진 글만 본문을 다시 읽어, 뒤 단계에서 요약을 채울 수 있게 한다
+        picks = [p for p in json.loads(out.read_text("utf-8"))["picks"] if "summary" not in p]
+        save_bodies(args.bodies, {p["id"]: read_body(p) for p in picks})
+        print(f"오늘 글이 이미 있음, 요약이 없는 글 {len(picks)}개")
         return
     config = json.loads((ROOT / "sources.json").read_text("utf-8"))
     history = [json.loads(p.read_text("utf-8")) for p in sorted((ROOT / "data").glob("*.json"))]
@@ -167,13 +182,9 @@ def main():
     for p in picks:
         body = p.pop("_body")
         if len(body) < 800:
-            try:
-                body = clean_text(article_text(p["url"])) or ""
-            except Exception as e:
-                print(f"본문 읽기 실패: {p['source']} ({type(e).__name__})")
-                body = ""
-        bodies[p["id"]] = body[:BODY_LIMIT]
-    Path(args.bodies).write_text(json.dumps(bodies, ensure_ascii=False), "utf-8")
+            body = read_body(p)
+        bodies[p["id"]] = body
+    save_bodies(args.bodies, bodies)
     day = {"date": f"{now:%Y-%m-%d}", "picks": picks, "more": more, "failed_sources": failed}
     out.parent.mkdir(exist_ok=True)
     out.write_text(json.dumps(day, ensure_ascii=False, indent=1) + "\n", "utf-8")

@@ -72,7 +72,7 @@ def main():
         except (anthropic.AuthenticationError, anthropic.PermissionDeniedError) as e:
             print(f"::warning::요약 중단: API 키를 확인할 것 ({type(e).__name__})")
             break
-        except (anthropic.APIError, RuntimeError, ValueError, KeyError, StopIteration) as e:
+        except (anthropic.APIError, RuntimeError, ValueError, KeyError, TypeError, StopIteration) as e:
             # 오류 내용에는 요청 정보가 섞일 수 있어 종류만 남긴다
             print(f"::warning::요약 실패: {pick['source']} ({type(e).__name__})")
     path.write_text(json.dumps(day, ensure_ascii=False, indent=1) + "\n", "utf-8")

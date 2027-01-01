@@ -11,6 +11,7 @@ from urllib.parse import urlsplit
 from urllib.robotparser import RobotFileParser
 
 USER_AGENT = "rss-reader/1.0"
+CLOUD_INTERNAL = {"168.63.129.16"}  # 공인 대역이지만 Azure 내부용이라 따로 막는다
 _robots = {}
 
 
@@ -19,7 +20,8 @@ def assert_public(url):
     if parts.scheme not in ("http", "https") or not parts.hostname:
         raise ValueError("허용하지 않는 주소")
     for info in socket.getaddrinfo(parts.hostname, parts.port or 443, type=socket.SOCK_STREAM):
-        if not ipaddress.ip_address(info[4][0].split("%")[0]).is_global:
+        address = info[4][0].split("%")[0]
+        if address in CLOUD_INTERNAL or not ipaddress.ip_address(address).is_global:
             raise ValueError("내부 주소는 읽지 않음")
 
 
@@ -107,8 +109,10 @@ def article_text(url):
     if "html" not in headers.get("Content-Type", ""):
         return ""
     page = raw.decode(headers.get_content_charset() or "utf-8", "replace")
-    m = re.search(r"(?is)<article\b.*?</article>", page)
-    for chunk in ([m.group()] if m else []) + [page]:
+    lower = page.lower()
+    start = lower.find("<article")
+    end = lower.find("</article>", start) if start >= 0 else -1
+    for chunk in ([page[start:end]] if end > 0 else []) + [page]:
         p = _Text()
         p.feed(chunk)
         text = re.sub(r"\s+", " ", "".join(p.out)).strip()
