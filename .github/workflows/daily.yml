@@ -1,0 +1,53 @@
+name: 오늘의 글
+
+on:
+  schedule:
+    - cron: "17 22 * * 0-4" # 한국 시간 평일 07:17
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+jobs:
+  daily:
+    if: github.repository == 'iohyeon/tech-reading-log' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+      issues: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.13"
+      - name: 글 수집
+        run: python src/collect.py --bodies "$RUNNER_TEMP/bodies.json"
+      - name: 요약 도구 설치
+        run: pip install --quiet --require-hashes --only-binary :all: -r requirements.txt
+      - name: AI 요약
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python src/summarize.py --bodies "$RUNNER_TEMP/bodies.json"
+      - name: 문서 생성
+        run: python src/render.py --issue "$RUNNER_TEMP/issue.md"
+      - name: 보안 검사
+        run: python src/check.py
+      - name: 저장소에 반영
+        id: publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash .github/publish.sh "오늘의 글 추가"
+      - name: 알림 이슈 만들기
+        if: steps.publish.outputs.new_day != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NEW_DAY: ${{ steps.publish.outputs.new_day }}
+        run: |
+          gh issue create --repo "$GITHUB_REPOSITORY" --title "$NEW_DAY 오늘의 글" \
+            --body-file "$RUNNER_TEMP/issue.md" --assignee "$GITHUB_REPOSITORY_OWNER"

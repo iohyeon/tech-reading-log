@@ -1,0 +1,378 @@
+{
+ "date": "2027-01-01",
+ "picks": [
+  {
+   "id": "e4def34558",
+   "title": "[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research",
+   "url": "https://latent.space/p/ainews-grok-5/",
+   "source": "Latent Space",
+   "topic": "ai",
+   "published": "2027-01-01T11:03+09:00",
+   "excerpt": "December 31, 2026 — Grok 5 takes #1 on FrontierRSI. Would it still win if we dropped the four tasks Claude refused?"
+  },
+  {
+   "id": "9ee1f15106",
+   "title": "Quoting Ben Collins",
+   "url": "https://simonwillison.net/2027/Jan/1/ben-collins/",
+   "source": "Simon Willison",
+   "topic": "ai",
+   "published": "2027-01-01T10:39+09:00",
+   "excerpt": "The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything moved me in some new or real…"
+  },
+  {
+   "id": "bd9980bea6",
+   "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+   "url": "https://huggingface.co/blog/agentic-resource-discovery",
+   "source": "Hugging Face",
+   "topic": "ai",
+   "published": "2026-12-30T09:00+09:00",
+   "excerpt": ""
+  },
+  {
+   "id": "1c4f45fedc",
+   "title": "Solving Advent of Code “Amplification Circuit” in Co",
+   "url": "https://abhinavsarkar.net/posts/solving-aoc19-amp-circuit/",
+   "source": "Lobsters",
+   "topic": "community",
+   "published": "2027-01-01T20:47+09:00",
+   "excerpt": "Comments"
+  },
+  {
+   "id": "d5ba54b44e",
+   "title": "“그래서 FDE가 뭔데요?” 질문별로 골라 읽는 글 7편",
+   "url": "https://yozm.wishket.com/magazine/detail/4139",
+   "source": "요즘IT",
+   "topic": "community",
+   "published": "2027-01-01T20:37+09:00",
+   "excerpt": "지난 한 해 요즘IT는 FDE(Forward Deployed Engineer) 이야기를 꾸준히 전했습니다. 인터뷰부터 채용 공고 분석, 현황 조사까지 어느새 20편이 넘는 글이 쌓였는데요. 무엇부터 읽어야 할지 고르기 어려웠다면, FDE에 관해 많이 묻는 질문 일곱 개를 추리고 질문마다…"
+  },
+  {
+   "id": "d500b92b97",
+   "title": "LeaderboardCoup Campaign Hijacks skills.sh Rankings with 10,000 Malicious Agent Skills",
+   "url": "https://www.infoq.com/news/2027/01/malicious-skills-infostealer/",
+   "source": "InfoQ",
+   "topic": "backend",
+   "published": "2027-01-01T17:08+09:00",
+   "excerpt": "JFrog researchers found LeaderboardCoup, a campaign that pushed about 10,000 malicious skills up the skills.sh rankings by exploiting how packages are indexed a…"
+  },
+  {
+   "id": "74726a0447",
+   "title": "The Hidden Infrastructure of the Internet",
+   "url": "https://blog.bytebytego.com/p/the-hidden-infrastructure-of-the",
+   "source": "ByteByteGo",
+   "topic": "backend",
+   "published": "2027-01-01T01:31+09:00",
+   "excerpt": "In this article, we’re going to look at this hidden layer in detail."
+  },
+  {
+   "id": "5cbf70efc2",
+   "title": "트랜잭션 없는 OpenSearch, 동시 갱신을 어떻게 막을까",
+   "url": "https://oliveyoung.tech/2026-12-31/opensearch-concurrent-update-kafka-key/",
+   "source": "올리브영",
+   "topic": "korea",
+   "published": "2026-12-31T09:00+09:00",
+   "excerpt": "Kafka 파티션 키를 상품번호로 통일해 락 없이 가격 정합성과 처리량을 확보한 방법"
+  },
+  {
+   "id": "f70d61ed01",
+   "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+   "url": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+   "source": "The Hacker News",
+   "topic": "security",
+   "published": "2027-01-01T20:30+09:00",
+   "excerpt": "Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous pen…"
+  },
+  {
+   "id": "a3112adc69",
+   "title": "Until breathing feels good",
+   "url": "https://www.technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good/",
+   "source": "MIT Technology Review",
+   "topic": "industry",
+   "published": "2027-01-01T19:00+09:00",
+   "excerpt": "“Potential homicide on a farm,” Huxley says from the wallscreen. “Three suspects, all of them still on site. Come on, Cu. The fresh air will do you good.” He si…"
+  }
+ ],
+ "more": [
+  {
+   "id": "6235480a86",
+   "title": "구글이 알려주는 AI 잘 쓰는 법 70가지",
+   "url": "https://yozm.wishket.com/magazine/detail/4138",
+   "source": "요즘IT",
+   "topic": "community"
+  },
+  {
+   "id": "0b72ec0385",
+   "title": "5성급 호텔이 AI에게 전화를 맡기기까지 (채널톡 FDE)",
+   "url": "https://yozm.wishket.com/magazine/detail/4135",
+   "source": "요즘IT",
+   "topic": "community"
+  },
+  {
+   "id": "2822d5feee",
+   "title": "오픈 웨이트 모델에 쿠버네티스 장애 10개를 맡겨 봤더니",
+   "url": "https://yozm.wishket.com/magazine/detail/4134",
+   "source": "요즘IT",
+   "topic": "community"
+  },
+  {
+   "id": "fddabed8e6",
+   "title": "다우가 미시시피강에 발암 추정 물질 약 11톤을 방류했다",
+   "url": "https://news.hada.io/topic?id=40133",
+   "source": "GeekNews",
+   "topic": "community"
+  },
+  {
+   "id": "11c38d95ae",
+   "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+   "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+   "source": "The Hacker News",
+   "topic": "security"
+  },
+  {
+   "id": "c70ec13941",
+   "title": "What are you doing this weekend?",
+   "url": "https://lobste.rs/s/zremyf/what_are_you_doing_this_weekend",
+   "source": "Lobsters",
+   "topic": "community"
+  },
+  {
+   "id": "2af8dee290",
+   "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+   "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+   "source": "The Hacker News",
+   "topic": "security"
+  },
+  {
+   "id": "29ce08223e",
+   "title": "분석을 꺼도 Codex Desktop이 Git diff 원문을 보냈다는 제보",
+   "url": "https://news.hada.io/topic?id=40130",
+   "source": "GeekNews",
+   "topic": "community"
+  },
+  {
+   "id": "66775a16ee",
+   "title": "AI가 과학 논문에서 찾은 이상 징후, 실수일까 조작일까?",
+   "url": "https://news.hada.io/topic?id=40128",
+   "source": "GeekNews",
+   "topic": "community"
+  },
+  {
+   "id": "c6de053b68",
+   "title": "How software development lost its way, and how we can continue to make serious software",
+   "url": "https://berthub.eu/articles/posts/how-software-development-lost-its-way-but-we-should-continue-with-serious-software/",
+   "source": "Lobsters",
+   "topic": "community"
+  },
+  {
+   "id": "2810b7fc11",
+   "title": "Keeping SSH keys off my laptop",
+   "url": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/",
+   "source": "Lobsters",
+   "topic": "community"
+  },
+  {
+   "id": "845a16820c",
+   "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+   "url": "https://github.com/openai/codex/issues/71902",
+   "source": "Hacker News",
+   "topic": "community"
+  },
+  {
+   "id": "98d3e29258",
+   "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+   "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+   "source": "The Hacker News",
+   "topic": "security"
+  },
+  {
+   "id": "eda988d4c5",
+   "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+   "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
+   "source": "Hacker News",
+   "topic": "community"
+  },
+  {
+   "id": "3f56bb3a04",
+   "title": "The government squeezes in one more startup stake before 2027",
+   "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
+   "source": "TechCrunch",
+   "topic": "industry"
+  },
+  {
+   "id": "60135369e8",
+   "title": "unkernel",
+   "url": "https://simonwillison.net/2026/Dec/31/unkernel/",
+   "source": "Simon Willison",
+   "topic": "ai"
+  },
+  {
+   "id": "c63b89b5cd",
+   "title": "Grok 5 and River-1-Base",
+   "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+   "source": "Simon Willison",
+   "topic": "ai"
+  },
+  {
+   "id": "352237b725",
+   "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
+   "url": "https://news.ycombinator.com/item?id=51139671",
+   "source": "Hacker News",
+   "topic": "community"
+  },
+  {
+   "id": "078cc72701",
+   "title": "Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)",
+   "url": "https://latent.space/p/2026-recap/",
+   "source": "Latent Space",
+   "topic": "ai"
+  },
+  {
+   "id": "2bc2192ee4",
+   "title": "DBTrail Uses DuckDB and Parquet for PostgreSQL Analytics",
+   "url": "https://www.infoq.com/news/2026/12/dbtrail-postgresql-analytics/",
+   "source": "InfoQ",
+   "topic": "backend"
+  },
+  {
+   "id": "3e567ddae4",
+   "title": "AI is coming up with math that even experts find strange",
+   "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+   "source": "TechCrunch",
+   "topic": "industry"
+  },
+  {
+   "id": "6d27551cac",
+   "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+   "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+   "source": "TechCrunch",
+   "topic": "industry"
+  },
+  {
+   "id": "e6911ed82e",
+   "title": "Dutch Court Bans Meta Smart Glasses",
+   "url": "https://www.schneier.com/blog/archives/2026/12/dutch-court-bans-meta-smart-glasses.html",
+   "source": "Schneier on Security",
+   "topic": "security"
+  },
+  {
+   "id": "0b7f93d7f0",
+   "title": "Rebuilding PayPal's Chargehound in One Week with a Coordinated Multi-Agent Workflow",
+   "url": "https://www.infoq.com/news/2026/12/paypal-multi-agent-workflow/",
+   "source": "InfoQ",
+   "topic": "backend"
+  },
+  {
+   "id": "cfd3a42511",
+   "title": "Google and Harbor Converge on ATIF v2.0 to Record AI Agent Trajectories across Harnesses",
+   "url": "https://www.infoq.com/news/2026/12/google-harbor-atif-v20/",
+   "source": "InfoQ",
+   "topic": "backend"
+  },
+  {
+   "id": "3be0fbc4d3",
+   "title": "How Copenhagen charts a path forward for clean shipping",
+   "url": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/",
+   "source": "MIT Technology Review",
+   "topic": "industry"
+  },
+  {
+   "id": "6304fdb78a",
+   "title": "[AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open",
+   "url": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
+   "source": "Latent Space",
+   "topic": "ai"
+  },
+  {
+   "id": "66a0298760",
+   "title": "A Bootiful Podcast: JetBrains' Sebastian Aigner on Kotlin Compose Multiplatform",
+   "url": "https://spring.io/blog/2026/12/31/a-bootiful-podcast-sebastian-aignar",
+   "source": "Spring",
+   "topic": "backend"
+  },
+  {
+   "id": "305039fd98",
+   "title": "Open-weight AI models in software delivery",
+   "url": "https://www.thoughtworks.com/insights/articles/open_weight_AI_models_in_software_delivery",
+   "source": "Thoughtworks",
+   "topic": "industry"
+  },
+  {
+   "id": "64911b6546",
+   "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+   "url": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/",
+   "source": "Latent Space",
+   "topic": "ai"
+  },
+  {
+   "id": "62d91d73ee",
+   "title": "Best practices for Well-Architected optimization with AWS Ops Agent – Part 3",
+   "url": "https://aws.amazon.com/blogs/architecture/best-practices-for-well-architected-optimization-with-aws-ops-agent-part-3/",
+   "source": "AWS Architecture",
+   "topic": "backend"
+  },
+  {
+   "id": "5379e2848b",
+   "title": "Best practices for Well-Architected optimization with AWS Ops Agent – Part 2",
+   "url": "https://aws.amazon.com/blogs/architecture/best-practices-for-well-architected-optimization-with-aws-ops-agent-part-2/",
+   "source": "AWS Architecture",
+   "topic": "backend"
+  },
+  {
+   "id": "48989c1966",
+   "title": "Best practices for Well-Architected optimization with AWS Ops Agent – Part 1",
+   "url": "https://aws.amazon.com/blogs/architecture/best-practices-for-well-architected-optimization-with-aws-ops-agent-part-1/",
+   "source": "AWS Architecture",
+   "topic": "backend"
+  },
+  {
+   "id": "f6af704ce6",
+   "title": "How DoorDash Uses a Transformer to Decide Which Stores We See First",
+   "url": "https://blog.bytebytego.com/p/how-doordash-uses-a-transformer-to",
+   "source": "ByteByteGo",
+   "topic": "backend"
+  },
+  {
+   "id": "2fe1c20379",
+   "title": "Creating your own luck in the tech industry with swyx",
+   "url": "https://newsletter.pragmaticengineer.com/p/creating-your-own-luck-in-the-tech",
+   "source": "The Pragmatic Engineer",
+   "topic": "industry"
+  },
+  {
+   "id": "15d0de8423",
+   "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+   "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+   "source": "GitHub Blog",
+   "topic": "backend"
+  },
+  {
+   "id": "739fd312b2",
+   "title": "Quoting Helen Toner",
+   "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+   "source": "Simon Willison",
+   "topic": "ai"
+  },
+  {
+   "id": "9d115d4bdd",
+   "title": "Job titles of the future: Neural implant trainer",
+   "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
+   "source": "MIT Technology Review",
+   "topic": "industry"
+  },
+  {
+   "id": "d71fd2ebd0",
+   "title": "Here are the climate highs and lows of 2026",
+   "url": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/",
+   "source": "MIT Technology Review",
+   "topic": "industry"
+  },
+  {
+   "id": "def81a707d",
+   "title": "“But the Job Is Running Fine”: Rebuilding MySQL CDC at Karrot",
+   "url": "https://medium.com/daangn/but-the-job-is-running-fine-rebuilding-mysql-cdc-at-karrot-9f75b8105a8c",
+   "source": "당근",
+   "topic": "korea"
+  }
+ ],
+ "failed_sources": []
+}
