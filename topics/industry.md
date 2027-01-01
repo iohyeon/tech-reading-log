@@ -2,4 +2,4 @@
 
 ## 오늘의 글로 읽은 기록
 
-- 2027-01-01 [Until breathing feels good](https://www.technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good/) (MIT Technology Review)
+- 2027-01-01 [숨 쉬는 것이 다시 좋아질 때까지](https://www.technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good/) (MIT Technology Review)

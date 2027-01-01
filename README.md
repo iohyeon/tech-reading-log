@@ -10,16 +10,16 @@
 
 | 주제 | 글 | 출처 |
 |---|---|---|
-| AI | [\[AINews\] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #​3 overall, #​1 in knowledge work and AI research](https://latent.space/p/ainews-grok-5/) | Latent Space |
-| AI | [Quoting Ben Collins](https://simonwillison.net/2027/Jan/1/ben-collins/) | Simon Willison |
-| AI | [Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data](https://huggingface.co/blog/agentic-resource-discovery) | Hugging Face |
+| AI | [\[AINews\] Grok 5, Neon를 앞서며 SpaceXSI를 프론티어에 복귀시키다: 종합 3위, 지식 노동과 AI 연구 1위](https://latent.space/p/ainews-grok-5/) | Latent Space |
+| AI | [Ben Collins 인용](https://simonwillison.net/2027/Jan/1/ben-collins/) | Simon Willison |
+| AI | [Agentic Resource Discovery 1.0과 Banyan: 에이전트를 세계의 공개 데이터에 연결하기](https://huggingface.co/blog/agentic-resource-discovery) | Hugging Face |
 | 개발자 커뮤니티 | [Solving Advent of Code “Amplification Circuit” in Co](https://abhinavsarkar.net/posts/solving-aoc19-amp-circuit/) | Lobsters |
 | 개발자 커뮤니티 | [다우가 미시시피강에 발암 추정 물질 약 11톤을 방류했다](https://news.hada.io/topic?id=40133) | GeekNews |
-| 백엔드와 아키텍처 | [LeaderboardCoup Campaign Hijacks skills.sh Rankings with 10,000 Malicious Agent Skills](https://www.infoq.com/news/2027/01/malicious-skills-infostealer/) | InfoQ |
-| 백엔드와 아키텍처 | [The Hidden Infrastructure of the Internet](https://blog.bytebytego.com/p/the-hidden-infrastructure-of-the) | ByteByteGo |
+| 백엔드와 아키텍처 | [LeaderboardCoup 캠페인, 악성 에이전트 스킬 10,000개로 skills.sh 순위 조작](https://www.infoq.com/news/2027/01/malicious-skills-infostealer/) | InfoQ |
+| 백엔드와 아키텍처 | [인터넷의 숨겨진 인프라](https://blog.bytebytego.com/p/the-hidden-infrastructure-of-the) | ByteByteGo |
 | 국내 기술 블로그 | [트랜잭션 없는 OpenSearch, 동시 갱신을 어떻게 막을까](https://oliveyoung.tech/2026-12-31/opensearch-concurrent-update-kafka-key/) | 올리브영 |
-| 보안 | [AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count](https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html) | The Hacker News |
-| IT 업계와 트렌드 | [Until breathing feels good](https://www.technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good/) | MIT Technology Review |
+| 보안 | [2027년 AI 기반 자율 펜테스팅: 취약점 개수보다 익스플로잇 증명이 중요한 이유](https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html) | The Hacker News |
+| IT 업계와 트렌드 | [숨 쉬는 것이 다시 좋아질 때까지](https://www.technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good/) | MIT Technology Review |
 
 [질문과 요약까지 보기](daily/2027/01/2027-01-01.md)
 
