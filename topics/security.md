@@ -6,4 +6,4 @@
 
 ## 오늘의 글로 읽은 기록
 
-- 2027-01-01 [AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count](https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html) (The Hacker News)
+- 2027-01-01 [2027년 AI 기반 자율 침투 테스트: 취약점 개수보다 익스플로잇 증거가 중요한 이유](https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html) (The Hacker News)

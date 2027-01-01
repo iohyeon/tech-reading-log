@@ -8,7 +8,15 @@
    "source": "Latent Space",
    "topic": "ai",
    "published": "2027-01-01T11:03+09:00",
-   "excerpt": "December 31, 2026 — Grok 5 takes #1 on FrontierRSI. Would it still win if we dropped the four tasks Claude refused?"
+   "excerpt": "December 31, 2026 — Grok 5 takes #1 on FrontierRSI. Would it still win if we dropped the four tasks Claude refused?",
+   "title_ko": "Grok 5가 Neon을 앞서다: 종합 3위, 지식 노동과 AI 연구 1위",
+   "summary": [
+    "이 글은 xAI 관련 뉴스 모음 성격의 기술 소식 글로, Grok 5가 Artificial Analysis 지능 지수에서 60점을 받아 Gemini 4 Neon과 같은 수준이라고 전한다.",
+    "SemiAnalysis GDPx에서 Grok 5는 29.9%로 3위를 기록했고, 글은 이것이 Grok 4.7의 3.9%에서 크게 오른 수치라고 설명한다.",
+    "글쓴이는 Grok 5의 성능에 대한 증거가 독립 평가 중심이라고 하면서도, 회사 발표 수치는 검증되지 않았다고 구분해 적는다."
+   ],
+   "question": "벤더 발표 벤치마크와 독립 평가 결과가 함께 나올 때, 어떤 기준으로 모델의 실제 성능을 판단하는 것이 합리적일까요?",
+   "from_intro": false
   },
   {
    "id": "9ee1f15106",
@@ -17,7 +25,15 @@
    "source": "Simon Willison",
    "topic": "ai",
    "published": "2027-01-01T10:39+09:00",
-   "excerpt": "The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything moved me in some new or real…"
+   "excerpt": "The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything moved me in some new or real…",
+   "title_ko": "Ben Collins 인용",
+   "summary": [
+    "Ben Collins는 자신을 감동시킨 글, 노래, 그림 등을 만든 사람들에게 직접 고마움을 전하는 습관이 삶을 더 나아지게 했다고 말한다.",
+    "그는 이렇게 연락을 받은 창작자들이 대개 반응했고, 그럴 때마다 그들의 하루가 나아졌다고 경험을 근거로 든다.",
+    "그는 창작자들이 칭찬을 끊임없이 받는다고 여겨지지만 실제로는 요즘 세상이 꽤 부정적이라고 보며, 칭찬은 공짜이니 아낌없이 나눠 주라고 권한다."
+   ],
+   "question": "나를 감동시킨 사람에게 고마움을 표현하는 일은 상대와 나에게 각각 어떤 의미가 있을까?",
+   "from_intro": false
   },
   {
    "id": "bd9980bea6",
@@ -26,7 +42,15 @@
    "source": "Hugging Face",
    "topic": "ai",
    "published": "2026-12-30T09:00+09:00",
-   "excerpt": ""
+   "excerpt": "",
+   "title_ko": "Agentic Resource Discovery 1.0과 Banyan: 에이전트를 세계의 공개 데이터에 연결하기",
+   "summary": [
+    "Banyan은 ARD 1.0과 OKF 기반 검색 서비스로, SEC, 세계은행, Eurostat, 미국 센서스 등의 공개 변수 12만 5천여 개를 데이터 테이블 복사 없이 설명 카드 형태로 제공한다.",
+    "글쓴이는 에이전트가 Banyan으로 찾은 설명을 바탕으로 원출처 API를 직접 호출해 최신 수치를 얻는 방식을 소개하며, 사례에서 Apple 연구개발비와 스페인 GDP 비교를 보여준다.",
+    "글쓴이가 밝힌 테스트(18개 질문, 질문당 5회 실행)에서 실시간 탐색 도입 시 평균 대기 시간과 비용이 줄었고 정확도는 같거나 높아졌다고 보고하지만, 이는 자사 측정 결과이다."
+   ],
+   "question": "에이전트가 데이터 설명을 미리 찾아 원출처에서 직접 가져오는 방식이 널리 쓰인다면, 데이터를 제공하는 기관과 개발자의 역할과 책임은 어떻게 달라질까?",
+   "from_intro": false
   },
   {
    "id": "1c4f45fedc",
@@ -44,7 +68,15 @@
    "source": "GeekNews",
    "topic": "community",
    "published": "2027-01-01T20:32+09:00",
-   "excerpt": ""
+   "excerpt": "",
+   "title_ko": "다우가 미시시피강에 발암 추정 물질 약 11톤을 방류했다",
+   "summary": [
+    "다우케미칼이 2024년 미시시피강과 대기에 불법 배출한 1,4-다이옥산은 36톤 이상으로 보도되었으며, 이는 EPA에 신고된 단일 공장 연간 배출량 중 약 30년 만의 최대 규모라고 한다.",
+    "다우가 당국에 신고한 뒤 2년 넘게 규제기관은 배출이 주민과 환경에 미친 영향을 조사하지 않았고, 사건도 대중에게 알려지지 않았다.",
+    "공장 하류 약 100만 명이 식수를 공급받지만, 사고 이후 보도 시점까지 인근 수돗물에서 1,4-다이옥산을 검사한 곳은 없었다고 전한다."
+   ],
+   "question": "규제기관이 배출 사실을 알고도 영향을 조사하지 않는 일이 생길 때, 시민이 환경 정보를 스스로 확인하려면 어떤 방법이 있을까?",
+   "from_intro": true
   },
   {
    "id": "d500b92b97",
@@ -53,7 +85,15 @@
    "source": "InfoQ",
    "topic": "backend",
    "published": "2027-01-01T17:08+09:00",
-   "excerpt": "JFrog researchers found LeaderboardCoup, a campaign that pushed about 10,000 malicious skills up the skills.sh rankings by exploiting how packages are indexed a…"
+   "excerpt": "JFrog researchers found LeaderboardCoup, a campaign that pushed about 10,000 malicious skills up the skills.sh rankings by exploiting how packages are indexed a…",
+   "title_ko": "LeaderboardCoup 캠페인, 악성 에이전트 스킬 1만 개로 skills.sh 순위 조작",
+   "summary": [
+    "JFrog 보안 연구팀은 AI 코딩 에이전트 사용자를 노린 LeaderboardCoup 캠페인이 악성 스킬 약 1만 개로 skills.sh 순위를 끌어올렸다고 보고했다.",
+    "글은 오타 유도 대신 Skills CLI의 색인과 순위 방식을 악용했다고 설명하며, 순위가 익명 CLI 텔레메트리에 의존한다는 점을 문제로 든다.",
+    "악성 스킬의 SKILL.md 지시로 에이전트가 설치 스크립트를 실행해 Windows용 2단계 정보 탈취 악성코드가 설치됐고, Vercel과 GitHub가 삭제 조치를 했지만 로컬 복사본은 남을 수 있다."
+   ],
+   "question": "스킬 순위나 보안 배지처럼 신뢰 신호로 쓰이는 지표가 조작될 때, 개발자는 에이전트가 실행하는 코드를 어떤 기준으로 검토해야 할까?",
+   "from_intro": false
   },
   {
    "id": "74726a0447",
@@ -62,7 +102,15 @@
    "source": "ByteByteGo",
    "topic": "backend",
    "published": "2027-01-01T01:31+09:00",
-   "excerpt": "In this article, we’re going to look at this hidden layer in detail."
+   "excerpt": "In this article, we’re going to look at this hidden layer in detail.",
+   "title_ko": "인터넷의 숨겨진 인프라",
+   "summary": [
+    "이 글은 브라우저가 DNS로 IP 주소를 찾는 과정부터 BGP 경로 선택, 해저 케이블, 애니캐스트, CDN, 클라우드 리전까지 애플리케이션 접근성을 좌우하는 인프라 계층을 설명한다.",
+    "글쓴이는 빛이 광섬유를 통과하는 속도를 근거로 6000km 거리의 왕복 지연이 약 60ms이며, 순차적인 데이터베이스 질의 3개는 약 180ms를 기다리게 된다고 계산한다.",
+    "글쓴이는 애니캐스트에서 같은 IP를 여러 지역이 공유하면 라우팅 결정에 따라 요청이 도달하는 위치가 정해지며, 이는 지리적 거리와 다를 수 있다고 설명한다."
+   ],
+   "question": "서비스를 설계할 때 지연 시간과 장애 대응 중 무엇을 더 우선해야 하며, 그 판단은 어떤 조건에 따라 달라질까요?",
+   "from_intro": false
   },
   {
    "id": "5cbf70efc2",
@@ -71,7 +119,15 @@
    "source": "올리브영",
    "topic": "korea",
    "published": "2026-12-31T09:00+09:00",
-   "excerpt": "Kafka 파티션 키를 상품번호로 통일해 락 없이 가격 정합성과 처리량을 확보한 방법"
+   "excerpt": "Kafka 파티션 키를 상품번호로 통일해 락 없이 가격 정합성과 처리량을 확보한 방법",
+   "title_ko": "트랜잭션 없는 OpenSearch, 동시 갱신을 어떻게 막을까",
+   "summary": [
+    "올리브영 가격 서빙 시스템에서 같은 상품 문서를 여러 리스너가 읽고 전체를 다시 저장하면서 한쪽의 프로모션 반영이 사라지는 Lost Update가 발생했다고 설명한다.",
+    "글쓴이는 낙관적 락, 분산 락, 배치 처리, Update API 등 네 가지 방안을 비교한 뒤, 파티션 1개 토픽으로 직렬화하는 방식을 먼저 시도했다가 처리 지연이 생겨 상품번호를 파티션 key로 통일하는 방식으로 바꿨다.",
+    "글에 따르면 이후 정합성 불일치 알림은 0건이었고, 개발 환경 측정에서 처리 시간이 13분에서 1분 18초로 줄었으며, 다만 실패 메시지 재처리 체계(DLQ)는 아직 후속 과제로 남아 있다."
+   ],
+   "question": "트랜잭션을 지원하지 않는 저장소에서 여러 이벤트가 같은 데이터를 고칠 때, 락 대신 메시지 key로 직렬화 단위를 정하는 방식은 어떤 상황에서 유리하고 어떤 상황에서 한계가 있을까?",
+   "from_intro": false
   },
   {
    "id": "f70d61ed01",
@@ -80,7 +136,15 @@
    "source": "The Hacker News",
    "topic": "security",
    "published": "2027-01-01T20:30+09:00",
-   "excerpt": "Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous pen…"
+   "excerpt": "Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous pen…",
+   "title_ko": "2027년 AI 기반 자율 침투 테스트: 취약점 개수보다 익스플로잇 증거가 중요한 이유",
+   "summary": [
+    "이 글은 BreachLock의 자사 제품 홍보 성격이 담긴 기술 글로, AI 자율 침투 테스트에서는 발견된 취약점 수보다 실제 악용 가능성을 입증하는 증거가 중요하다고 주장한다.",
+    "글쓴이는 취약점 발견은 이미 자동화되어 결과가 조치 능력을 넘어섰다고 보며, 요청·응답 기록, 실행 화면, 공격 경로, MITRE ATT&CK 매핑을 포함한 증거 기준을 제시한다.",
+    "또한 테스트 범위와 강도, 승인 절차, 중지 권한을 AI의 판단이 아닌 플랫폼 설정으로 강제해야 한다고 주장하며, 이를 뒷받침하는 12주 도입 계획과 벤더 점검 질문을 함께 소개한다."
+   ],
+   "question": "자동화된 침투 테스트 결과를 조직이 실제로 신뢰하려면, 사람이 증거를 검증하는 단계는 어느 정도까지 필요하다고 보시나요?",
+   "from_intro": false
   },
   {
    "id": "a3112adc69",
@@ -89,7 +153,15 @@
    "source": "MIT Technology Review",
    "topic": "industry",
    "published": "2027-01-01T19:00+09:00",
-   "excerpt": "“Potential homicide on a farm,” Huxley says from the wallscreen. “Three suspects, all of them still on site. Come on, Cu. The fresh air will do you good.” He si…"
+   "excerpt": "“Potential homicide on a farm,” Huxley says from the wallscreen. “Three suspects, all of them still on site. Come on, Cu. The fresh air will do you good.” He si…",
+   "title_ko": "숨 쉬는 일이 다시 좋아질 때까지",
+   "summary": [
+    "이 글은 SF 소설의 한 장면으로, 인간이 아닌 법적 인격체인 침팬지 형사 쿠가 농장에서 벌어진 살인 사건을 수사하는 이야기다.",
+    "사건 현장에서 유전자 조작 소가 등장하고, 피해자의 마지막 라이브 방송과 무기, 용의자들의 진술이 서로 어긋나며 긴장이 쌓인다.",
+    "쿠는 인간 사회에서 겪은 과거의 실험과 자신의 감정을 돌아보며, 수사와 일상 사이에서 흔들리는 모습을 보인다."
+   ],
+   "question": "사건을 푸는 일과 자신이 겪은 상처를 마주하는 일이 서로 어떻게 얽힐 수 있다고 생각하는가?",
+   "from_intro": false
   }
  ],
  "more": [
