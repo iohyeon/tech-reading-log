@@ -175,6 +175,7 @@ def main():
         bodies[p["id"]] = body[:BODY_LIMIT]
     Path(args.bodies).write_text(json.dumps(bodies, ensure_ascii=False), "utf-8")
     day = {"date": f"{now:%Y-%m-%d}", "picks": picks, "more": more, "failed_sources": failed}
+    out.parent.mkdir(exist_ok=True)
     out.write_text(json.dumps(day, ensure_ascii=False, indent=1) + "\n", "utf-8")
     print(f"고른 글 {len(picks)}개, 더 볼 글 {len(more)}개, 본문 확보 {sum(bool(b) for b in bodies.values())}개")
 
