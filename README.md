@@ -14,7 +14,7 @@
 | AI | [Quoting Ben Collins](https://simonwillison.net/2027/Jan/1/ben-collins/) | Simon Willison |
 | AI | [Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data](https://huggingface.co/blog/agentic-resource-discovery) | Hugging Face |
 | 개발자 커뮤니티 | [Solving Advent of Code “Amplification Circuit” in Co](https://abhinavsarkar.net/posts/solving-aoc19-amp-circuit/) | Lobsters |
-| 개발자 커뮤니티 | [“그래서 FDE가 뭔데요?” 질문별로 골라 읽는 글 7편](https://yozm.wishket.com/magazine/detail/4139) | 요즘IT |
+| 개발자 커뮤니티 | [다우가 미시시피강에 발암 추정 물질 약 11톤을 방류했다](https://news.hada.io/topic?id=40133) | GeekNews |
 | 백엔드와 아키텍처 | [LeaderboardCoup Campaign Hijacks skills.sh Rankings with 10,000 Malicious Agent Skills](https://www.infoq.com/news/2027/01/malicious-skills-infostealer/) | InfoQ |
 | 백엔드와 아키텍처 | [The Hidden Infrastructure of the Internet](https://blog.bytebytego.com/p/the-hidden-infrastructure-of-the) | ByteByteGo |
 | 국내 기술 블로그 | [트랜잭션 없는 OpenSearch, 동시 갱신을 어떻게 막을까](https://oliveyoung.tech/2026-12-31/opensearch-concurrent-update-kafka-key/) | 올리브영 |
