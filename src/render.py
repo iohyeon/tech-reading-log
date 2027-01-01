@@ -39,7 +39,8 @@ def render_picks(day, topics, for_issue=False):
         out.append(f"**생각해 볼 질문:** {md(p.get('question') or DEFAULT_QUESTION)}\n")
         if p.get("summary"):
             lines = "\n".join(f"- {md(s)}" for s in p["summary"])
-            out.append(f"<details><summary>AI 요약 보기 (원문을 읽은 뒤 확인)</summary>\n\n{lines}\n\n</details>\n")
+            basis = "피드 소개글만 보고 쓴 요약" if p.get("from_intro") else "원문을 읽은 뒤 확인"
+            out.append(f"<details><summary>AI 요약 보기 ({basis})</summary>\n\n{lines}\n\n</details>\n")
         elif p.get("excerpt"):
             out.append(f"<details><summary>피드 소개글 보기 (AI 요약 없음)</summary>\n\n{md(p['excerpt'])}\n\n</details>\n")
         out.append(f"[내 생각 쓰기]({thought_link(p, day['date'])})\n")

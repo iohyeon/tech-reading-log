@@ -34,7 +34,7 @@ class Safety(unittest.TestCase):
             self.assertFalse(safety.find_sensitive(safety.clean_text(s)))
 
     def test_allows_normal_text(self):
-        for s in ("1+a@users.noreply.github.com", "git@github.com:a/b.git", "2027-01-01 토큰 1,000개", "https://a.com/20270101123456"):
+        for s in ("1+a@users.noreply.github.com", "git@github.com:a/b.git", "2027-01-01 토큰 1,000개", "https://a.com/20270101123456", "2002 2003 2004 2005"):
             self.assertEqual(safety.find_sensitive(s), [])
 
     def test_hostile_input_stays_fast(self):

@@ -16,6 +16,7 @@ from safety import clean_text, clean_url, find_sensitive
 ROOT = Path(__file__).resolve().parent.parent
 KST = timezone(timedelta(hours=9))
 MORE_TOTAL, MORE_PER_SOURCE, BODY_LIMIT = 40, 3, 20_000
+FULL_TEXT = 800  # 이보다 짧으면 전문이 아니라 소개글로 본다
 
 
 def local(tag):
@@ -142,6 +143,13 @@ def select(items, config, history, now):
     return picks, more
 
 
+def best_body(pick, feed_text):
+    """피드에 전문이 없으면 원문을 읽고, 원문도 못 읽으면 피드가 준 소개글을 쓴다."""
+    if len(feed_text) >= FULL_TEXT:
+        return feed_text
+    return read_body(pick) or (feed_text if len(feed_text) >= 200 else "")
+
+
 def read_body(pick):
     try:
         return clean_text(article_text(pick["url"]))
@@ -163,7 +171,12 @@ def main():
     if out.exists():
         # 요약이 빠진 글만 본문을 다시 읽어, 뒤 단계에서 요약을 채울 수 있게 한다
         picks = [p for p in json.loads(out.read_text("utf-8"))["picks"] if "summary" not in p]
-        save_bodies(args.bodies, {p["id"]: read_body(p) for p in picks})
+        feeds = {s["name"]: s for s in json.loads((ROOT / "sources.json").read_text("utf-8"))["sources"]}
+        bodies = {}
+        for p in picks:
+            found = [i["_body"] for i in load(feeds[p["source"]])[1] if i["id"] == p["id"]] if p["source"] in feeds else []
+            bodies[p["id"]] = best_body(p, found[0] if found else "")
+        save_bodies(args.bodies, bodies)
         print(f"오늘 글이 이미 있음, 요약이 없는 글 {len(picks)}개")
         return
     config = json.loads((ROOT / "sources.json").read_text("utf-8"))
@@ -180,10 +193,7 @@ def main():
         sys.exit("고를 글이 없음: 피드 상태를 확인할 것")
     bodies = {}
     for p in picks:
-        body = p.pop("_body")
-        if len(body) < 800:
-            body = read_body(p)
-        bodies[p["id"]] = body
+        bodies[p["id"]] = best_body(p, p.pop("_body"))
     save_bodies(args.bodies, bodies)
     day = {"date": f"{now:%Y-%m-%d}", "picks": picks, "more": more, "failed_sources": failed}
     out.parent.mkdir(exist_ok=True)
