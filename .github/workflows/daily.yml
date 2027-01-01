@@ -19,6 +19,7 @@ jobs:
     permissions:
       contents: write # 생성 문서 커밋
       issues: write # 알림 이슈 생성
+      id-token: write # 저장된 키 없이 Claude API에 로그인
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -32,8 +33,11 @@ jobs:
         run: "pip install --quiet --require-hashes --only-binary=:all: -r requirements.txt"
       - name: AI 요약
         env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-        run: python src/summarize.py --bodies "$RUNNER_TEMP/bodies.json"
+          ANTHROPIC_FEDERATION_RULE_ID: ${{ secrets.ANTHROPIC_FEDERATION_RULE_ID }}
+          ANTHROPIC_ORGANIZATION_ID: ${{ secrets.ANTHROPIC_ORGANIZATION_ID }}
+          ANTHROPIC_SERVICE_ACCOUNT_ID: ${{ secrets.ANTHROPIC_SERVICE_ACCOUNT_ID }}
+          ANTHROPIC_WORKSPACE_ID: ${{ secrets.ANTHROPIC_WORKSPACE_ID }}
+        run: bash .github/summarize.sh
       - name: 문서 생성
         run: python src/render.py --issue "$RUNNER_TEMP/issue.md"
       - name: 보안 검사

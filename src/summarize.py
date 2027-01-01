@@ -1,4 +1,4 @@
-"""고른 글을 Claude로 요약한다. ANTHROPIC_API_KEY가 없으면 조용히 건너뛴다."""
+"""고른 글을 Claude로 요약한다. 인증 설정이 없으면 건너뛴다."""
 import argparse
 import json
 import os
@@ -48,8 +48,8 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--bodies", required=True)
     args = ap.parse_args()
-    if not os.environ.get("ANTHROPIC_API_KEY"):
-        print("API 키가 없어 요약을 건너뜀")
+    if not (os.environ.get("ANTHROPIC_FEDERATION_RULE_ID") or os.environ.get("ANTHROPIC_API_KEY")):
+        print("인증 설정이 없어 요약을 건너뜀")
         return
     path = ROOT / "data" / f"{datetime.now(KST):%Y-%m-%d}.json"
     bodies_path = Path(args.bodies)
@@ -70,11 +70,12 @@ def main():
             pick.update(summarize(client, pick, body))
             done += 1
         except (anthropic.AuthenticationError, anthropic.PermissionDeniedError) as e:
-            print(f"::warning::요약 중단: API 키를 확인할 것 ({type(e).__name__})")
+            print(f"::warning::요약 중단: 인증 설정을 확인할 것 ({type(e).__name__})")
             break
-        except (anthropic.APIError, RuntimeError, ValueError, KeyError, TypeError, StopIteration) as e:
+        except (anthropic.AnthropicError, RuntimeError, ValueError, KeyError, TypeError, StopIteration) as e:
             # 오류 내용에는 요청 정보가 섞일 수 있어 종류만 남긴다
-            print(f"::warning::요약 실패: {pick['source']} ({type(e).__name__})")
+            reason = e if type(e) is RuntimeError else getattr(e, "status_code", "")
+            print(f"::warning::요약 실패: {pick['source']} ({type(e).__name__} {reason})")
     path.write_text(json.dumps(day, ensure_ascii=False, indent=1) + "\n", "utf-8")
     print(f"요약 {done}개")
 
