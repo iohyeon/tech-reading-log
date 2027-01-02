@@ -87,6 +87,7 @@ def write(rel, text):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--issue", help="이슈 본문을 쓸 파일")
+    ap.add_argument("--date", help="이슈 본문으로 쓸 날짜(기본은 가장 최근)")
     args = ap.parse_args()
     config = json.loads((ROOT / "sources.json").read_text("utf-8"))
     topics = {t["id"]: t["name"] for t in config["topics"]}
@@ -144,7 +145,7 @@ def main():
     write("README.md", "\n".join(out))
 
     if args.issue and days:
-        d = days[0]
+        d = next(x for x in days if x["date"] == args.date) if args.date else days[0]
         text = (f"읽었으면 이 이슈를 닫으면 됩니다. [저장소에서 보기]({BASE}/blob/main/{day_path(d['date'])})\n\n"
                 + render_picks(d, topics, for_issue=True))
         if len(text) > 60_000:

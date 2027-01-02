@@ -6,7 +6,7 @@ import re
 import sys
 import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from pathlib import Path
 
@@ -165,9 +165,12 @@ def save_bodies(path, bodies):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--bodies", required=True, help="요약에 쓸 본문을 둘 임시 파일(저장소 밖)")
+    ap.add_argument("--date", type=date.fromisoformat, help="이미 모은 날짜의 빠진 요약만 준비(새로 모으지 않음)")
     args = ap.parse_args()
     now = datetime.now(KST)
-    out = ROOT / "data" / f"{now:%Y-%m-%d}.json"
+    out = ROOT / "data" / f"{args.date or now.date()}.json"
+    if args.date and not out.exists():
+        sys.exit(f"{args.date}에 모은 글이 없음")
     if out.exists():
         # 요약이 빠진 글만 본문을 다시 읽어, 뒤 단계에서 요약을 채울 수 있게 한다
         picks = [p for p in json.loads(out.read_text("utf-8"))["picks"] if "summary" not in p]
@@ -177,7 +180,7 @@ def main():
             found = [i["_body"] for i in load(feeds[p["source"]])[1] if i["id"] == p["id"]] if p["source"] in feeds else []
             bodies[p["id"]] = best_body(p, found[0] if found else "")
         save_bodies(args.bodies, bodies)
-        print(f"오늘 글이 이미 있음, 요약이 없는 글 {len(picks)}개")
+        print(f"{out.stem} 글이 이미 있음, 요약이 없는 글 {len(picks)}개")
         return
     config = json.loads((ROOT / "sources.json").read_text("utf-8"))
     history = [json.loads(p.read_text("utf-8")) for p in sorted((ROOT / "data").glob("*.json"))]

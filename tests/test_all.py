@@ -84,7 +84,8 @@ class Summarize(unittest.TestCase):
     def call(self, stop, data):
         create = mock.Mock(return_value=SimpleNamespace(stop_reason=stop, content=[
             SimpleNamespace(type="thinking"), SimpleNamespace(type="text", text=json.dumps(data))]))
-        return summarize.summarize(SimpleNamespace(messages=SimpleNamespace(create=create)), item(1, "A", "ai"), "본문")
+        client = SimpleNamespace(messages=SimpleNamespace(create=create))
+        return summarize.tidy(summarize.ask_api(client, item(1, "A", "ai"), "본문"))
 
     def test_output_is_cleaned(self):
         out = self.call("end_turn", {"title_ko": "<b>제목</b>", "summary": ["a", "b", "c", "d"], "question": "왜?"})
@@ -103,6 +104,19 @@ class Render(unittest.TestCase):
         self.assertLess(out.index("왜?"), out.index("<details>"))
         self.assertLess(out.index("<details>"), out.index("- 요약"))
         self.assertIn("](https://redirect.github.com/a/b/issues/1)", out)
+
+
+class ClaudeCodeTest(unittest.TestCase):
+    def test_runs_without_tools_or_api_key(self):
+        data = {"title_ko": "제목", "summary": ["한 문장"], "question": "왜?"}
+        reply = mock.Mock(returncode=0, stdout=json.dumps({"is_error": False, "structured_output": data}))
+        with mock.patch.dict("os.environ", {"ANTHROPIC_API_KEY": "x"}), \
+                mock.patch("summarize.subprocess.run", return_value=reply) as run:
+            self.assertEqual(summarize.ask_claude_code({"title": "t"}, "본문"), data)
+        cmd = run.call_args.args[0]
+        self.assertEqual(cmd[cmd.index("--tools") + 1], "")
+        self.assertIn("--safe-mode", cmd)
+        self.assertNotIn("ANTHROPIC_API_KEY", run.call_args.kwargs["env"])
 
 
 if __name__ == "__main__":
