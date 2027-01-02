@@ -6,5 +6,5 @@
 
 ## 오늘의 글로 읽은 기록
 
-- 2027-01-01 [Solving Advent of Code “Amplification Circuit” in Co](https://abhinavsarkar.net/posts/solving-aoc19-amp-circuit/) (Lobsters)
+- 2027-01-01 [Co 언어로 푸는 Advent of Code "Amplification Circuit"](https://abhinavsarkar.net/posts/solving-aoc19-amp-circuit/) (Lobsters)
 - 2027-01-01 [다우가 미시시피강에 발암 추정 물질 약 11톤을 방류했다](https://news.hada.io/topic?id=40133) (GeekNews)

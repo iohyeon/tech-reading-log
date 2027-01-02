@@ -13,7 +13,7 @@
 | AI | [Grok 5가 Neon을 앞서다: 종합 3위, 지식 노동과 AI 연구 1위](https://latent.space/p/ainews-grok-5/) | Latent Space |
 | AI | [Ben Collins 인용](https://simonwillison.net/2027/Jan/1/ben-collins/) | Simon Willison |
 | AI | [Agentic Resource Discovery 1.0과 Banyan: 에이전트를 세계의 공개 데이터에 연결하기](https://huggingface.co/blog/agentic-resource-discovery) | Hugging Face |
-| 개발자 커뮤니티 | [Solving Advent of Code “Amplification Circuit” in Co](https://abhinavsarkar.net/posts/solving-aoc19-amp-circuit/) | Lobsters |
+| 개발자 커뮤니티 | [Co 언어로 푸는 Advent of Code "Amplification Circuit"](https://abhinavsarkar.net/posts/solving-aoc19-amp-circuit/) | Lobsters |
 | 개발자 커뮤니티 | [다우가 미시시피강에 발암 추정 물질 약 11톤을 방류했다](https://news.hada.io/topic?id=40133) | GeekNews |
 | 백엔드와 아키텍처 | [LeaderboardCoup 캠페인, 악성 에이전트 스킬 1만 개로 skills.sh 순위 조작](https://www.infoq.com/news/2027/01/malicious-skills-infostealer/) | InfoQ |
 | 백엔드와 아키텍처 | [인터넷의 숨겨진 인프라](https://blog.bytebytego.com/p/the-hidden-infrastructure-of-the) | ByteByteGo |

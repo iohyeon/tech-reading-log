@@ -59,7 +59,15 @@
    "source": "Lobsters",
    "topic": "community",
    "published": "2027-01-01T20:47+09:00",
-   "excerpt": "Comments"
+   "excerpt": "Comments",
+   "title_ko": "Co 언어로 푸는 Advent of Code \"Amplification Circuit\"",
+   "summary": [
+    "글쓴이는 2019년 Advent of Code의 Intcode 문제 Amplification Circuit을 직접 만든 언어 Co로 풀었고, Co는 코루틴과 채널을 내장한 JavaScript 비슷한 문법의 언어라고 소개한다.",
+    "Co에는 배열이나 맵 같은 복합 자료구조가 없어서, 글쓴이는 인덱스를 받아 값을 돌려주는 함수를 메모리로 쓰고 쓰기 때문에 새 함수를 감싸는 클로저 체인 방식으로 메모리를 구현했다.",
+    "글쓴이는 이 메모리 방식이 Day 7 정도 규모에서는 동작했지만, 쓰기가 많은 다른 문제에서는 성능 문제가 생길 것이라고 스스로 평가한다."
+   ],
+   "question": "복합 자료구조 없이 클로저만으로 상태를 표현하는 방식은 언제 실용적이고, 언제 한계에 부딪힐까요? 여러분이 익숙한 언어에서 비슷한 제약을 우회했던 경험이 있나요?",
+   "from_intro": false
   },
   {
    "id": "fddabed8e6",
